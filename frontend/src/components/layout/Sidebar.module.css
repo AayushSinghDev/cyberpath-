@@ -1,0 +1,118 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #0f1117;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  transition: width 0.2s ease;
+  overflow: hidden;
+  position: sticky;
+  top: 0;
+}
+.sidebar.collapsed { width: 56px; }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  flex-shrink: 0;
+}
+.brand { display: flex; align-items: center; gap: 8px; }
+.brandIcon { font-size: 20px; }
+.brandName { font-size: 15px; font-weight: 600; letter-spacing: -0.2px; }
+.toggleBtn {
+  width: 28px; height: 28px; border-radius: 6px;
+  background: rgba(255,255,255,0.07); border: none;
+  color: rgba(255,255,255,0.6); font-size: 16px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.15s; flex-shrink: 0;
+}
+.toggleBtn:hover { background: rgba(255,255,255,0.12); color: white; }
+
+.userCard {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  flex-shrink: 0;
+}
+.avatar {
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 600; color: white; flex-shrink: 0;
+}
+.userInfo { min-width: 0; }
+.userName { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.userXP { font-size: 11px; color: rgba(255,255,255,0.45); margin-top: 1px; }
+
+.progressWrap { padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,0.07); flex-shrink: 0; }
+
+.nav { display: flex; flex-direction: column; gap: 2px; padding: 8px; flex-shrink: 0; }
+.navItem {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 10px; border-radius: 8px;
+  font-size: 13px; font-weight: 500;
+  color: rgba(255,255,255,0.55);
+  transition: all 0.15s; text-decoration: none;
+}
+.navItem:hover { background: rgba(255,255,255,0.07); color: white; }
+.navItem.active { background: rgba(29,158,117,0.2); color: #5DCAA5; }
+.navIcon { font-size: 15px; width: 20px; text-align: center; flex-shrink: 0; }
+.navLabel { white-space: nowrap; }
+
+.divider { height: 1px; background: rgba(255,255,255,0.07); margin: 4px 0; flex-shrink: 0; }
+
+.chaptersSection { flex: 1; overflow-y: auto; padding: 8px; min-height: 0; }
+.chaptersSection::-webkit-scrollbar { width: 4px; }
+.chaptersSection::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 2px; }
+
+.sectionLabel { font-size: 10px; font-weight: 600; color: rgba(255,255,255,0.3); text-transform: uppercase; letter-spacing: 0.08em; padding: 4px 10px 6px; }
+
+.chaptersList { display: flex; flex-direction: column; gap: 1px; }
+
+.phaseHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  width: 100%; padding: 6px 10px 4px;
+  background: none; border: none; cursor: pointer;
+  font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.35);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  text-align: left; border-radius: 6px;
+  transition: color 0.15s;
+}
+.phaseHeader:hover { color: rgba(255,255,255,0.6); }
+
+.chapterItem {
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 10px; border-radius: 7px;
+  font-size: 12.5px; color: rgba(255,255,255,0.55);
+  text-decoration: none; transition: all 0.15s;
+  cursor: pointer;
+}
+.chapterItem:hover:not(.chapterLocked) { background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.85); }
+.chapterActive { background: rgba(29,158,117,0.15) !important; color: #5DCAA5 !important; }
+.chapterLocked { opacity: 0.4; cursor: not-allowed; }
+
+.chapterDot { font-size: 13px; width: 18px; text-align: center; flex-shrink: 0; }
+.dot_done { color: #5DCAA5; }
+.dot_active { color: rgba(255,255,255,0.8); }
+.dot_locked { color: rgba(255,255,255,0.3); font-size: 11px; }
+
+.chapterTitle { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.doneCheck { font-size: 11px; color: #5DCAA5; flex-shrink: 0; }
+
+.bottom {
+  padding: 8px;
+  border-top: 1px solid rgba(255,255,255,0.07);
+  flex-shrink: 0;
+}
+.logoutBtn {
+  display: flex; align-items: center; gap: 10px;
+  width: 100%; padding: 8px 10px; border-radius: 8px;
+  background: none; border: none; cursor: pointer;
+  font-size: 13px; color: rgba(255,255,255,0.4);
+  transition: all 0.15s;
+}
+.logoutBtn:hover { background: rgba(255,255,255,0.07); color: rgba(255,255,255,0.7); }

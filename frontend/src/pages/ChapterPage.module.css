@@ -1,0 +1,24 @@
+.page { display: flex; flex-direction: column; min-height: 100vh; background: var(--bg); }
+
+.loading { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 60vh; gap: 12px; color: var(--text-secondary); }
+.spinner { width: 32px; height: 32px; border: 3px solid var(--border); border-top-color: var(--green); border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.header { background: #0f1117; color: white; padding: 24px 32px 0; }
+.backBtn { background: none; border: none; color: rgba(255,255,255,0.5); font-size: 13px; cursor: pointer; margin-bottom: 12px; padding: 0; transition: color 0.15s; }
+.backBtn:hover { color: rgba(255,255,255,0.9); }
+.headerContent { }
+.badge { display: flex; align-items: center; gap: 8px; font-size: 12px; color: rgba(255,255,255,0.4); margin-bottom: 8px; }
+.title { font-size: 26px; font-weight: 600; letter-spacing: -0.3px; margin-bottom: 8px; }
+.intro { font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.6; max-width: 700px; margin-bottom: 16px; }
+.statusPills { display: flex; gap: 8px; padding-bottom: 0; }
+.pill { display: inline-flex; align-items: center; gap: 4px; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 500; background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.5); border: 1px solid rgba(255,255,255,0.1); }
+.pillDone { background: rgba(29,158,117,0.25); color: #5DCAA5; border-color: rgba(29,158,117,0.3); }
+.pillComplete { background: rgba(186,117,23,0.25); color: #FAC775; border-color: rgba(186,117,23,0.3); }
+
+.tabs { display: flex; gap: 0; background: #0f1117; padding: 0 32px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.tab { padding: 14px 20px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.4); background: none; border: none; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; transition: all 0.15s; }
+.tab:hover { color: rgba(255,255,255,0.7); }
+.tabActive { color: #5DCAA5; border-bottom-color: #1D9E75; }
+
+.content { flex: 1; padding: 32px; max-width: 860px; margin: 0 auto; width: 100%; }

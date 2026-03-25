@@ -1,0 +1,37 @@
+.wrap { }
+.section { margin-bottom: 40px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+.section:last-child { border-bottom: none; }
+.heading { font-size: 20px; font-weight: 600; margin-bottom: 16px; letter-spacing: -0.2px; }
+
+.prose { font-size: 15px; line-height: 1.75; color: var(--text); }
+.prose p { margin-bottom: 12px; }
+.prose strong { font-weight: 600; }
+
+.analogyBox {
+  background: #FAEEDA; border-left: 3px solid #EF9F27; border-radius: 0 10px 10px 0;
+  padding: 14px 18px; margin: 18px 0;
+}
+.analogyLabel { font-size: 11px; font-weight: 700; color: #854F0B; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
+.analogyBox p { font-size: 14px; line-height: 1.65; color: #633806; margin: 0; }
+
+.points { list-style: none; display: flex; flex-direction: column; gap: 8px; margin: 14px 0; }
+.point { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.6; }
+.pointDot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); flex-shrink: 0; margin-top: 7px; }
+
+.codeWrap { border-radius: 10px; overflow: hidden; margin: 16px 0; border: 1px solid var(--border); }
+.codeHeader { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: #1a1a2e; color: rgba(255,255,255,0.5); font-size: 12px; }
+.copyBtn { background: rgba(255,255,255,0.1); border: none; color: rgba(255,255,255,0.7); padding: 3px 10px; border-radius: 5px; font-size: 12px; cursor: pointer; }
+.copyBtn:hover { background: rgba(255,255,255,0.18); }
+.codeWrap pre { background: #1e1e2e; color: #cdd6f4; padding: 16px 14px; margin: 0; font-size: 13px; line-height: 1.75; overflow-x: auto; }
+
+.hackingBox { margin: 16px 0; }
+.hackingBox p { font-size: 14px; color: var(--text-secondary); padding: 12px 14px; background: var(--red-light); border-radius: var(--radius); border-left: 3px solid #E24B4A; }
+
+.tableWrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.table th { background: var(--gray-50); padding: 10px 14px; text-align: left; font-weight: 500; font-size: 12px; color: var(--text-secondary); border-bottom: 1px solid var(--border); }
+.table td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+.table tr:last-child td { border-bottom: none; }
+.table tr:nth-child(even) td { background: var(--gray-50); }
+
+.nextWrap { text-align: center; padding: 32px 0 16px; }

@@ -1,0 +1,58 @@
+.page { padding: 32px; max-width: 960px; margin: 0 auto; }
+.pageTitle { font-size: 24px; font-weight: 600; margin-bottom: 24px; letter-spacing: -0.3px; }
+
+.layout { display: grid; grid-template-columns: 280px 1fr; gap: 20px; align-items: start; }
+
+.profileCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 28px; text-align: center; }
+.avatarWrap { position: relative; display: inline-block; margin-bottom: 14px; }
+.avatar { width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; color: white; margin: 0 auto; }
+.levelBadge { position: absolute; bottom: 0; right: 0; background: #0f1117; color: #5DCAA5; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 20px; border: 2px solid var(--surface); }
+.name { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+.email { font-size: 13px; color: var(--text-secondary); margin-bottom: 10px; }
+
+.levelSection { text-align: left; margin: 20px 0; }
+.levelHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.levelLabel { font-size: 13px; font-weight: 600; }
+.levelXP { font-size: 12px; color: var(--text-secondary); }
+.levelHint { font-size: 11px; color: var(--text-muted); margin-top: 5px; }
+
+.colorPicker { margin-top: 20px; text-align: left; }
+.colorLabel { font-size: 12px; font-weight: 500; color: var(--text-secondary); margin-bottom: 8px; }
+.colors { display: flex; gap: 8px; flex-wrap: wrap; }
+.colorBtn { width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; transition: all 0.15s; }
+.colorBtn:hover { transform: scale(1.15); }
+.colorSelected { border-color: #0f1117 !important; box-shadow: 0 0 0 2px var(--green); }
+
+.statsWrap { display: flex; flex-direction: column; gap: 16px; }
+
+.statsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.statCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 16px; text-align: center; }
+.statIcon { font-size: 20px; display: block; margin-bottom: 8px; }
+.statValue { font-size: 22px; font-weight: 700; margin-bottom: 2px; }
+.statLabel { font-size: 11px; color: var(--text-secondary); }
+.s_amber { border-top: 3px solid var(--amber); }
+.s_red { border-top: 3px solid #E24B4A; }
+.s_green { border-top: 3px solid var(--green); }
+.s_blue { border-top: 3px solid var(--blue); }
+
+.achievementsCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 20px; }
+.achievementsCard h3 { font-size: 15px; font-weight: 600; margin-bottom: 14px; }
+.achievements { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.achievement { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: var(--radius); border: 1px solid var(--border); }
+.achievementEarned { background: var(--green-light); border-color: rgba(29,158,117,0.25); }
+.achievementLocked { opacity: 0.5; }
+.achievementIcon { font-size: 20px; flex-shrink: 0; }
+.achievementTitle { font-size: 12px; font-weight: 600; margin-bottom: 2px; }
+.achievementDesc { font-size: 11px; color: var(--text-secondary); }
+
+.infoCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px; }
+.infoCard h3 { font-size: 15px; font-weight: 600; margin-bottom: 14px; }
+.infoRow { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.infoRow:last-child { border-bottom: none; }
+.infoRow span:first-child { color: var(--text-secondary); }
+
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; }
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .achievements { grid-template-columns: repeat(2, 1fr); }
+}

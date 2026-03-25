@@ -1,0 +1,49 @@
+.page { padding: 32px; max-width: 900px; margin: 0 auto; }
+.loading { display: flex; align-items: center; justify-content: center; height: 60vh; }
+.spinner { width: 32px; height: 32px; border: 3px solid var(--border); border-top-color: var(--green); border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.pageHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 32px; flex-wrap: wrap; gap: 16px; }
+.pageHeader h1 { font-size: 24px; font-weight: 600; margin-bottom: 4px; }
+.pageHeader p { font-size: 14px; color: var(--text-secondary); }
+.myRankCard { background: #0f1117; color: white; padding: 16px 24px; border-radius: var(--radius-lg); text-align: center; }
+.myRankLabel { font-size: 12px; color: rgba(255,255,255,0.4); margin-bottom: 4px; }
+.myRankNum { font-size: 28px; font-weight: 700; color: #5DCAA5; }
+
+.podium { display: flex; align-items: flex-end; justify-content: center; gap: 16px; margin-bottom: 32px; padding: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); }
+.podiumItem { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; max-width: 160px; }
+.podiumCrown { font-size: 22px; }
+.podiumAvatar { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; color: white; }
+.podiumName { font-size: 13px; font-weight: 600; text-align: center; }
+.podiumXP { font-size: 12px; color: var(--text-secondary); }
+.podiumBlock { display: flex; align-items: center; justify-content: center; width: 100%; border-radius: var(--radius) var(--radius) 0 0; font-size: 20px; padding: 10px 0; }
+.pb1 { background: linear-gradient(180deg, #FFF0C0, #F9CB42); height: 70px; }
+.pb2 { background: linear-gradient(180deg, #f0f0f0, #D3D1C7); height: 50px; }
+.pb3 { background: linear-gradient(180deg, #FDEBD0, #EF9F27); height: 36px; }
+
+.tableCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); overflow: hidden; margin-bottom: 28px; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table th { background: var(--gray-50); padding: 12px 16px; text-align: left; font-size: 12px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 1px solid var(--border); }
+.table td { padding: 12px 16px; border-bottom: 1px solid var(--border); }
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background: var(--gray-50); }
+.myRow td { background: rgba(29,158,117,0.05) !important; }
+
+.rankCell { width: 60px; }
+.rankNum { font-size: 13px; color: var(--text-muted); font-weight: 500; }
+.userCell { display: flex; align-items: center; gap: 10px; }
+.miniAvatar { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: white; flex-shrink: 0; }
+.userName { font-weight: 500; }
+.youBadge { display: inline-block; background: var(--green-light); color: var(--green-dark); font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 20px; margin-left: 8px; }
+.xpCell { }
+.xpBadge { background: var(--amber-light); color: var(--amber); padding: 3px 10px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+.chaptersCell { color: var(--text-secondary); font-size: 13px; }
+
+.xpGuide { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px; }
+.xpGuide h3 { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+.xpGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.xpItem { text-align: center; padding: 14px 10px; background: var(--gray-50); border-radius: var(--radius); }
+.xpAmount { display: block; font-size: 16px; font-weight: 700; color: var(--amber); margin-bottom: 4px; }
+.xpDesc { display: block; font-size: 12px; color: var(--text-secondary); }
+
+@media (max-width: 600px) { .xpGrid { grid-template-columns: repeat(2, 1fr); } }
